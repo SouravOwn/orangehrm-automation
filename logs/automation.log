@@ -1,0 +1,115 @@
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.base.BaseTest - ======================================================
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.base.BaseTest -   OrangeHRM UI Automation Suite Starting
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.utils.ConfigReader - Configuration loaded successfully from: src/test/resources/config.properties
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.base.BaseTest -   Target URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.base.BaseTest -   Browser: chrome
+2026-03-24 12:33:37 [main] INFO  com.orangehrm.base.BaseTest - ======================================================
+2026-03-24 12:33:38 [main] INFO  com.orangehrm.utils.ExtentReportManager - ExtentReports initialized. Report will be generated at: reports/extent-report.html
+2026-03-24 12:33:42 [main] INFO  com.orangehrm.base.BaseTest - WebDriver initialized. Browser: chrome
+2026-03-24 12:33:42 [main] INFO  com.orangehrm.base.BaseTest - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:33:43 [main] INFO  com.orangehrm.tests.LoginTest - === TC-01: Verify Login Page Title and Logo ===
+2026-03-24 12:33:43 [main] INFO  com.orangehrm.utils.ExtentReportManager - Created ExtentTest node for: TC-01: Login Page Title & Logo Verification
+2026-03-24 12:33:48 [main] INFO  com.orangehrm.pages.LoginPage - Login page loaded
+2026-03-24 12:33:48 [main] INFO  com.orangehrm.pages.LoginPage - Page title retrieved: 'OrangeHRM'
+2026-03-24 12:33:49 [main] INFO  com.orangehrm.pages.LoginPage - Login logo displayed: true
+2026-03-24 12:33:49 [main] INFO  com.orangehrm.pages.LoginPage - Login form visible: true
+2026-03-24 12:33:49 [main] INFO  com.orangehrm.tests.LoginTest - TC-01 PASSED: Login page title and logo verified successfully.
+2026-03-24 12:33:49 [main] INFO  com.orangehrm.base.BaseTest - TEST PASSED: TC01_verifyLoginPageTitleAndLogo
+2026-03-24 12:33:50 [main] INFO  com.orangehrm.base.BaseTest - WebDriver quit successfully.
+2026-03-24 12:33:50 [main] INFO  com.orangehrm.base.BaseTest - WebDriver initialized. Browser: chrome
+2026-03-24 12:33:50 [main] INFO  com.orangehrm.base.BaseTest - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:33:55 [main] INFO  com.orangehrm.tests.LoginTest - === TC-02: Verify Successful Login and Dashboard Redirect ===
+2026-03-24 12:33:55 [main] INFO  com.orangehrm.utils.ExtentReportManager - Created ExtentTest node for: TC-02: Successful Login & Dashboard Redirect
+2026-03-24 12:33:56 [main] INFO  com.orangehrm.pages.LoginPage - Login page loaded
+2026-03-24 12:33:56 [main] INFO  com.orangehrm.pages.LoginPage - Entered username: 'Admin'
+2026-03-24 12:33:56 [main] INFO  com.orangehrm.pages.LoginPage - Password entered
+2026-03-24 12:33:56 [main] INFO  com.orangehrm.pages.LoginPage - Login button clicked
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.pages.DashboardPage - Dashboard page loaded
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.pages.DashboardPage - Dashboard URL check: true | URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.pages.DashboardPage - Top navigation bar visible: true
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.tests.LoginTest - TC-02 PASSED: Successful login and dashboard redirect verified.
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.base.BaseTest - TEST PASSED: TC02_verifySuccessfulLoginAndDashboardRedirect
+2026-03-24 12:34:01 [main] INFO  com.orangehrm.base.BaseTest - WebDriver quit successfully.
+2026-03-24 12:34:02 [main] INFO  com.orangehrm.base.BaseTest - WebDriver initialized. Browser: chrome
+2026-03-24 12:34:02 [main] INFO  com.orangehrm.base.BaseTest - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:34:07 [main] INFO  com.orangehrm.tests.LoginTest - === TC-03: Verify All Dashboard Widgets ===
+2026-03-24 12:34:07 [main] INFO  com.orangehrm.utils.ExtentReportManager - Created ExtentTest node for: TC-03: Dashboard Widget Verification
+2026-03-24 12:34:09 [main] INFO  com.orangehrm.pages.LoginPage - Login page loaded
+2026-03-24 12:34:09 [main] INFO  com.orangehrm.pages.LoginPage - Entered username: 'Admin'
+2026-03-24 12:34:09 [main] INFO  com.orangehrm.pages.LoginPage - Password entered
+2026-03-24 12:34:09 [main] INFO  com.orangehrm.pages.LoginPage - Login button clicked
+2026-03-24 12:34:15 [main] INFO  com.orangehrm.pages.DashboardPage - Dashboard page loaded
+2026-03-24 12:34:35 [main] ERROR com.orangehrm.pages.DashboardPage - Widget 'Time at Work' not found or not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(text(),'Time at Work')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53131}, goog:processID: 19556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53131/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba5827f66fd480b1f4dd50f93fb9095c
+2026-03-24 12:34:55 [main] ERROR com.orangehrm.pages.DashboardPage - Widget 'My Actions' not found or not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(text(),'My Actions')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53131}, goog:processID: 19556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53131/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba5827f66fd480b1f4dd50f93fb9095c
+2026-03-24 12:35:16 [main] ERROR com.orangehrm.pages.DashboardPage - Widget 'Quick Launch' not found or not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(text(),'Quick Launch')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53131}, goog:processID: 19556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53131/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba5827f66fd480b1f4dd50f93fb9095c
+2026-03-24 12:35:36 [main] ERROR com.orangehrm.pages.DashboardPage - Widget 'Buzz Latest Posts' not found or not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(text(),'Buzz Latest Posts')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53131}, goog:processID: 19556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53131/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba5827f66fd480b1f4dd50f93fb9095c
+2026-03-24 12:35:57 [main] ERROR com.orangehrm.pages.DashboardPage - Widget 'Employees on Leave' not found or not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //*[contains(text(),'Employees on Leave')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53131}, goog:processID: 19556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53131/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba5827f66fd480b1f4dd50f93fb9095c
+2026-03-24 12:35:57 [main] INFO  com.orangehrm.pages.DashboardPage - Widget visibility status: {Quick Launch=false, Buzz Latest Posts=false, My Actions=false, Time at Work=false, Employees on Leave Today=false}
+2026-03-24 12:35:57 [main] ERROR com.orangehrm.base.BaseTest - TEST FAILED: TC03_verifyAllDashboardWidgets
+2026-03-24 12:35:57 [main] INFO  com.orangehrm.utils.ScreenshotUtil - Screenshot saved: E:\orangehrm-automation\screenshots\TC03_verifyAllDashboardWidgets_20260324_123557.png
+2026-03-24 12:35:57 [main] INFO  com.orangehrm.utils.ScreenshotUtil - Screenshot attached to Allure report for: TC03_verifyAllDashboardWidgets
+2026-03-24 12:35:57 [main] ERROR com.orangehrm.base.BaseTest - Failure screenshot captured for: TC03_verifyAllDashboardWidgets
+2026-03-24 12:35:57 [main] INFO  com.orangehrm.base.BaseTest - WebDriver quit successfully.
+2026-03-24 12:35:58 [main] INFO  com.orangehrm.base.BaseTest - WebDriver initialized. Browser: chrome
+2026-03-24 12:35:58 [main] INFO  com.orangehrm.base.BaseTest - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:36:04 [main] INFO  com.orangehrm.tests.LoginTest - === TC-04: Verify Invalid Credentials Error Message ===
+2026-03-24 12:36:04 [main] INFO  com.orangehrm.utils.ExtentReportManager - Created ExtentTest node for: TC-04: Invalid Credentials Error Message
+2026-03-24 12:36:05 [main] INFO  com.orangehrm.pages.LoginPage - Login page loaded
+2026-03-24 12:36:05 [main] INFO  com.orangehrm.pages.LoginPage - Entered username: 'invalidUser'
+2026-03-24 12:36:05 [main] INFO  com.orangehrm.pages.LoginPage - Password entered
+2026-03-24 12:36:05 [main] INFO  com.orangehrm.pages.LoginPage - Login button clicked (expecting failure)
+2026-03-24 12:36:07 [main] INFO  com.orangehrm.pages.LoginPage - Error message displayed: 'Invalid credentials'
+2026-03-24 12:36:07 [main] INFO  com.orangehrm.pages.LoginPage - User on login page: true
+2026-03-24 12:36:07 [main] INFO  com.orangehrm.tests.LoginTest - TC-04 PASSED: Invalid credentials error message verified.
+2026-03-24 12:36:07 [main] INFO  com.orangehrm.base.BaseTest - TEST PASSED: TC04_verifyInvalidCredentialsErrorMessage
+2026-03-24 12:36:07 [main] INFO  com.orangehrm.base.BaseTest - WebDriver quit successfully.
+2026-03-24 12:36:08 [main] INFO  com.orangehrm.base.BaseTest - WebDriver initialized. Browser: chrome
+2026-03-24 12:36:08 [main] INFO  com.orangehrm.base.BaseTest - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 12:36:13 [main] INFO  com.orangehrm.tests.LoginTest - === TC-05: Verify Blank Credentials Field Validation ===
+2026-03-24 12:36:13 [main] INFO  com.orangehrm.utils.ExtentReportManager - Created ExtentTest node for: TC-05: Blank Credentials Field Validation
+2026-03-24 12:36:14 [main] INFO  com.orangehrm.pages.LoginPage - Login page loaded
+2026-03-24 12:36:14 [main] INFO  com.orangehrm.pages.LoginPage - Login attempted with blank credentials
+2026-03-24 12:36:34 [main] ERROR com.orangehrm.pages.LoginPage - Username required message not found: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@name='username']/following-sibling::span[contains(@class,'oxd-input-field-error-message')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Sourav\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53356}, goog:processID: 4700, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53356/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7786c02c1a2351ddbe1ffaf562018817
+2026-03-24 12:36:34 [main] ERROR com.orangehrm.base.BaseTest - TEST FAILED: TC05_verifyBlankCredentialsValidationMessages
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.utils.ScreenshotUtil - Screenshot saved: E:\orangehrm-automation\screenshots\TC05_verifyBlankCredentialsValidationMessages_20260324_123634.png
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.utils.ScreenshotUtil - Screenshot attached to Allure report for: TC05_verifyBlankCredentialsValidationMessages
+2026-03-24 12:36:35 [main] ERROR com.orangehrm.base.BaseTest - Failure screenshot captured for: TC05_verifyBlankCredentialsValidationMessages
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.base.BaseTest - WebDriver quit successfully.
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.base.BaseTest - ======================================================
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.base.BaseTest -   All tests completed. Generating reports...
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.base.BaseTest - ======================================================
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.utils.ExtentReportManager - ExtentReports flushed successfully.
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.base.BaseTest - Extent HTML report saved: reports/extent-report.html
+2026-03-24 12:36:35 [main] INFO  com.orangehrm.utils.PdfReportGenerator - Starting PDF conversion: reports/extent-report.html -> reports/test-report.pdf
+2026-03-24 12:36:39 [main] INFO  com.orangehrm.utils.PdfReportGenerator - PDF report generated successfully at: reports/test-report.pdf
+2026-03-24 12:36:39 [main] INFO  com.orangehrm.base.BaseTest - PDF report saved: reports/test-report.pdf

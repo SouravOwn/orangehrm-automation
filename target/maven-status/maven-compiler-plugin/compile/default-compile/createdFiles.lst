@@ -1,0 +1,7 @@
+com\orangehrm\utils\ExtentReportManager.class
+com\orangehrm\pages\DashboardPage.class
+com\orangehrm\pages\LoginPage.class
+com\orangehrm\utils\ScreenshotUtil.class
+com\orangehrm\utils\ConfigReader.class
+com\orangehrm\utils\PdfReportGenerator.class
+com\orangehrm\base\BaseTest.class

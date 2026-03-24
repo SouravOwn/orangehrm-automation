@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T12:33:38 IST" name="OrangeHRM_UI_Automation_Suite" finished-at="2026-03-24T12:36:35 IST" duration-ms="177105">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T12:33:38 IST" name="Login_And_Dashboard_Tests" finished-at="2026-03-24T12:36:35 IST" duration-ms="177105">
+      <class name="com.orangehrm.tests.LoginTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:37 IST" name="beforeSuite" finished-at="2026-03-24T12:33:38 IST" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:38 IST" name="setUp" finished-at="2026-03-24T12:33:43 IST" duration-ms="5122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC01_verifyLoginPageTitleAndLogo()[pri:1, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:43 IST" name="TC01_verifyLoginPageTitleAndLogo" description="Verify login page title and logo are displayed correctly" finished-at="2026-03-24T12:33:49 IST" duration-ms="5815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_verifyLoginPageTitleAndLogo -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:49 IST" name="tearDown" finished-at="2026-03-24T12:33:50 IST" duration-ms="639" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC01_verifyLoginPageTitleAndLogo status=SUCCESS method=LoginTest.TC01_verifyLoginPageTitleAndLogo()[pri:1, instance:com.orangehrm.tests.LoginTest@34414ffc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:50 IST" name="setUp" finished-at="2026-03-24T12:33:55 IST" duration-ms="5598" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC02_verifySuccessfulLoginAndDashboardRedirect()[pri:2, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:33:55 IST" name="TC02_verifySuccessfulLoginAndDashboardRedirect" description="Log in as Admin and verify redirect to dashboard" finished-at="2026-03-24T12:34:01 IST" duration-ms="5477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_verifySuccessfulLoginAndDashboardRedirect -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:34:01 IST" name="tearDown" finished-at="2026-03-24T12:34:01 IST" duration-ms="224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC02_verifySuccessfulLoginAndDashboardRedirect status=SUCCESS method=LoginTest.TC02_verifySuccessfulLoginAndDashboardRedirect()[pri:2, instance:com.orangehrm.tests.LoginTest@34414ffc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:34:01 IST" name="setUp" finished-at="2026-03-24T12:34:07 IST" duration-ms="6038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC03_verifyAllDashboardWidgets()[pri:3, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:34:07 IST" name="TC03_verifyAllDashboardWidgets" description="Verify all 5 dashboard widgets are present and visible" finished-at="2026-03-24T12:35:57 IST" duration-ms="109693" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[FAILED: Dashboard widget 'Time at Work' is not present or not visible. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: FAILED: Dashboard widget 'Time at Work' is not present or not visible. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.orangehrm.tests.LoginTest.assertWidget(LoginTest.java:278)
+at com.orangehrm.tests.LoginTest.TC03_verifyAllDashboardWidgets(LoginTest.java:152)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_verifyAllDashboardWidgets -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:35:57 IST" name="tearDown" finished-at="2026-03-24T12:35:57 IST" duration-ms="539" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC03_verifyAllDashboardWidgets status=FAILURE method=LoginTest.TC03_verifyAllDashboardWidgets()[pri:3, instance:com.orangehrm.tests.LoginTest@34414ffc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:35:57 IST" name="setUp" finished-at="2026-03-24T12:36:04 IST" duration-ms="6509" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC04_verifyInvalidCredentialsErrorMessage()[pri:4, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:04 IST" name="TC04_verifyInvalidCredentialsErrorMessage" description="Verify error message on login with invalid credentials" finished-at="2026-03-24T12:36:07 IST" duration-ms="3374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_verifyInvalidCredentialsErrorMessage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:07 IST" name="tearDown" finished-at="2026-03-24T12:36:07 IST" duration-ms="176" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC04_verifyInvalidCredentialsErrorMessage status=SUCCESS method=LoginTest.TC04_verifyInvalidCredentialsErrorMessage()[pri:4, instance:com.orangehrm.tests.LoginTest@34414ffc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:07 IST" name="setUp" finished-at="2026-03-24T12:36:13 IST" duration-ms="5282" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC05_verifyBlankCredentialsValidationMessages()[pri:5, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:13 IST" name="TC05_verifyBlankCredentialsValidationMessages" description="Verify field-level validation messages for blank credentials" finished-at="2026-03-24T12:36:34 IST" duration-ms="21644" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[FAILED: Username field validation message mismatch. Expected 'Required' but got: '' expected [Required] but found []]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: FAILED: Username field validation message mismatch. Expected 'Required' but got: '' expected [Required] but found []
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.orangehrm.tests.LoginTest.TC05_verifyBlankCredentialsValidationMessages(LoginTest.java:245)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_verifyBlankCredentialsValidationMessages -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:34 IST" name="tearDown" finished-at="2026-03-24T12:36:35 IST" duration-ms="726" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC05_verifyBlankCredentialsValidationMessages status=FAILURE method=LoginTest.TC05_verifyBlankCredentialsValidationMessages()[pri:5, instance:com.orangehrm.tests.LoginTest@34414ffc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.orangehrm.tests.LoginTest@34414ffc]" started-at="2026-03-24T12:36:35 IST" name="afterSuite" finished-at="2026-03-24T12:36:39 IST" duration-ms="3677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.orangehrm.tests.LoginTest -->
+    </test> <!-- Login_And_Dashboard_Tests -->
+  </suite> <!-- OrangeHRM_UI_Automation_Suite -->
+</testng-results>
